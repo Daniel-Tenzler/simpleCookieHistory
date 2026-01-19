@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Cookie History Tracker",
+  "version": "1.0.0",
+  "description": "Track and display complete history of cookie changes in real-time",
+  "icons": {
+    "16": "icons/icon-16.svg",
+    "48": "icons/icon-48.svg",
+    "128": "icons/icon-128.svg"
+  },
+  "devtools_page": "devtools.html",
+  "permissions": [
+    "cookies",
+    "storage",
+    "activeTab",
+    "tabs",
+    "sidePanel",
+    "alarms"
+  ],
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "host_permissions": [
+    "<all_urls>",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Cookie History Tracker"
+  }
+}

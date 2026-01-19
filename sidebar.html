@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles/sidebar.css">
+</head>
+<body>
+  <div class="cookie-sidebar">
+    <header class="sidebar-header">
+      <h2>🍪 History</h2>
+      <div class="header-controls">
+        <button id="sidebar-darkmode-toggle" class="darkmode-btn" title="Toggle Dark Mode">🌙</button>
+        <button id="close-sidebar" class="close-btn">×</button>
+      </div>
+    </header>
+    
+    <div class="sidebar-content">
+      <div id="sidebar-history" class="sidebar-history">
+        <div class="loading">Loading...</div>
+      </div>
+    </div>
+    
+    <footer class="sidebar-footer">
+      <div class="sidebar-stats" id="sidebar-stats">0 changes</div>
+      <div class="sidebar-buttons">
+        <button id="sidebar-refresh">🔄</button>
+        <button id="sidebar-clear">Clear</button>
+      </div>
+    </footer>
+  </div>
+  
+  <script src="sidebar.js"></script>
+</body>
+</html>

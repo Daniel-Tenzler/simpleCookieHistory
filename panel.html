@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles/panel.css">
+</head>
+<body>
+  <div class="cookie-history-panel">
+    <header class="panel-header">
+      <div class="header-title-row">
+        <h1>🍪 Cookie History</h1>
+        <button id="darkmode-toggle" class="darkmode-btn" title="Toggle Dark Mode">🌙</button>
+      </div>
+      <div class="controls">
+        <input type="text" id="filter-input" placeholder="Filter...">
+        <button id="snapshot-cookies">📸</button>
+        <button id="create-test-cookie">🧪</button>
+        <button id="refresh-history">🔄</button>
+        <button id="clear-history">Clear</button>
+        <button id="toggle-sidebar">Sidebar</button>
+      </div>
+    </header>
+    
+    <main class="history-container">
+      <div id="history-list" class="history-list">
+        <div class="loading">Loading...</div>
+      </div>
+    </main>
+    
+    <footer class="panel-footer">
+      <span id="entry-count">0 entries</span>
+      <button id="export-history">Export</button>
+    </footer>
+  </div>
+  
+  <script src="panel.js"></script>
+</body>
+</html>
